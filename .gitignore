@@ -1,0 +1,12 @@
+# Binaries
+reqtap
+reqtap.exe
+*.exe
+*.test
+*.out
+
+# IDE and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
